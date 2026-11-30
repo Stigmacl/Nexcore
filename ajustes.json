@@ -1,5 +1,5 @@
 {
-  "version": "0.6.83",
+  "version": "0.6.87",
   "ajustes": [
     {
       "id": "energia",
@@ -475,7 +475,7 @@
     {
       "id": "serviciosretrasados",
       "nombre": "Retrasar servicios de programas al iniciar",
-      "descripcion": "2 servicios de programas (actualizadores y ayudantes) parten unos 2 minutos después de entrar, cuando el escritorio ya está listo: Acer Device Management Framework, ChatGPT.",
+      "descripcion": "1 servicio de programas (actualizadores y ayudantes) parten unos 2 minutos después de entrar, cuando el escritorio ya está listo: Acer Device Management Framework.",
       "nota": "Nunca toca servicios de Windows, antivirus, audio, Bluetooth, touchpad, VPN, acceso remoto ni temperatura.",
       "grupo": "optimizacion",
       "perfiles": [
@@ -735,6 +735,69 @@
         {
           "colmena": "HKLM",
           "ruta": "SOFTWARE\\Policies\\Microsoft\\Edge",
+          "nombre": "BackgroundModeEnabled",
+          "valor": 0
+        }
+      ],
+      "servicios": [],
+      "accionPropia": false
+    },
+    {
+      "id": "edge-reposo",
+      "nombre": "Pestañas en reposo en Edge",
+      "descripcion": "Las pestañas que no usas en 15 minutos se duermen y liberan memoria. No se cierran.",
+      "nota": null,
+      "grupo": "debloat",
+      "perfiles": [],
+      "reinicio": null,
+      "registro": [
+        {
+          "colmena": "HKLM",
+          "ruta": "SOFTWARE\\Policies\\Microsoft\\Edge",
+          "nombre": "SleepingTabsEnabled",
+          "valor": 1
+        },
+        {
+          "colmena": "HKLM",
+          "ruta": "SOFTWARE\\Policies\\Microsoft\\Edge",
+          "nombre": "SleepingTabsTimeout",
+          "valor": 900
+        }
+      ],
+      "servicios": [],
+      "accionPropia": false
+    },
+    {
+      "id": "chrome-memoria",
+      "nombre": "Ahorro de memoria en Chrome",
+      "descripcion": "Chrome duerme las pestañas que no usas y libera memoria. Vuelven al hacer clic.",
+      "nota": null,
+      "grupo": "debloat",
+      "perfiles": [],
+      "reinicio": null,
+      "registro": [
+        {
+          "colmena": "HKLM",
+          "ruta": "SOFTWARE\\Policies\\Google\\Chrome",
+          "nombre": "HighEfficiencyModeEnabled",
+          "valor": 1
+        }
+      ],
+      "servicios": [],
+      "accionPropia": false
+    },
+    {
+      "id": "chrome-fondo",
+      "nombre": "Chrome abierto en segundo plano",
+      "descripcion": "Chrome se cierra de verdad al cerrar su ventana. Libera memoria si no lo usas.",
+      "nota": null,
+      "grupo": "debloat",
+      "perfiles": [],
+      "reinicio": null,
+      "registro": [
+        {
+          "colmena": "HKLM",
+          "ruta": "SOFTWARE\\Policies\\Google\\Chrome",
           "nombre": "BackgroundModeEnabled",
           "valor": 0
         }

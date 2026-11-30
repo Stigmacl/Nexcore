@@ -1,10 +1,10 @@
-# Lista completa de ajustes de NexCore 0.6.83
+# Lista completa de ajustes de NexCore 0.6.87
 
 Todo lo que NexCore **puede** cambiar en Windows. Nada se aplica solo: tú eliges cada ajuste, NexCore guarda el valor anterior antes de tocar nada y todo se deshace desde **Optimización → Historial**.
 
 Esta lista se genera automáticamente desde el programa en cada versión (`NexCore.exe --exportar-ajustes`), así que siempre coincide con lo que hace el `.exe` publicado.
 
-**45 ajustes.** `HKCU` = solo tu usuario · `HKLM` = todo el equipo (pide administrador).
+**48 ajustes.** `HKCU` = solo tu usuario · `HKLM` = todo el equipo (pide administrador).
 
 ## Optimización
 
@@ -172,7 +172,7 @@ Al apagar, Windows guarda su núcleo y arranca en menos tiempo. Con disco mecán
 | `HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Power` | `HiberbootEnabled` | 1 |
 
 ### Retrasar servicios de programas al iniciar  `serviciosretrasados`
-2 servicios de programas (actualizadores y ayudantes) parten unos 2 minutos después de entrar, cuando el escritorio ya está listo: Acer Device Management Framework, ChatGPT.
+1 servicio de programas (actualizadores y ayudantes) parten unos 2 minutos después de entrar, cuando el escritorio ya está listo: Acer Device Management Framework.
 <br>_Recomendado en: Modo liviano, Oficina, Teletrabajo · Requiere reiniciar · Nunca toca servicios de Windows, antivirus, audio, Bluetooth, touchpad, VPN, acceso remoto ni temperatura._
 
 Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
@@ -330,6 +330,28 @@ Edge deja de cargarse al iniciar Windows y de seguir abierto al cerrarlo. Libera
 |---|---|---|
 | `HKLM\SOFTWARE\Policies\Microsoft\Edge` | `StartupBoostEnabled` | 0 |
 | `HKLM\SOFTWARE\Policies\Microsoft\Edge` | `BackgroundModeEnabled` | 0 |
+
+### Pestañas en reposo en Edge  `edge-reposo`
+Las pestañas que no usas en 15 minutos se duermen y liberan memoria. No se cierran.
+
+| Registro | Valor | Queda en |
+|---|---|---|
+| `HKLM\SOFTWARE\Policies\Microsoft\Edge` | `SleepingTabsEnabled` | 1 |
+| `HKLM\SOFTWARE\Policies\Microsoft\Edge` | `SleepingTabsTimeout` | 900 |
+
+### Ahorro de memoria en Chrome  `chrome-memoria`
+Chrome duerme las pestañas que no usas y libera memoria. Vuelven al hacer clic.
+
+| Registro | Valor | Queda en |
+|---|---|---|
+| `HKLM\SOFTWARE\Policies\Google\Chrome` | `HighEfficiencyModeEnabled` | 1 |
+
+### Chrome abierto en segundo plano  `chrome-fondo`
+Chrome se cierra de verdad al cerrar su ventana. Libera memoria si no lo usas.
+
+| Registro | Valor | Queda en |
+|---|---|---|
+| `HKLM\SOFTWARE\Policies\Google\Chrome` | `BackgroundModeEnabled` | 0 |
 
 ### Historial de actividad  `actividad`
 Windows deja de registrar los programas y archivos que abres.
