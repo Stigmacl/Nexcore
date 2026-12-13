@@ -1,5 +1,5 @@
 {
-  "version": "0.6.90",
+  "version": "0.6.91",
   "ajustes": [
     {
       "id": "energia",
@@ -432,6 +432,32 @@
       "accionPropia": false
     },
     {
+      "id": "reabrirapps",
+      "nombre": "No reabrir apps al prender",
+      "descripcion": "Windows deja de abrir solos los programas que quedaron abiertos al apagar. Lo que quitaste del inicio no vuelve.",
+      "nota": null,
+      "grupo": "optimizacion",
+      "perfiles": [
+        "gamer",
+        "oficina",
+        "basico",
+        "teletrabajo",
+        "stream",
+        "creador"
+      ],
+      "reinicio": null,
+      "registro": [
+        {
+          "colmena": "HKCU",
+          "ruta": "Software\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+          "nombre": "RestartApps",
+          "valor": 0
+        }
+      ],
+      "servicios": [],
+      "accionPropia": false
+    },
+    {
       "id": "ultimoacceso",
       "nombre": "Sin registrar la fecha de último acceso",
       "descripcion": "Windows deja de escribir en el disco cada vez que abres un archivo o una carpeta. En discos mecánicos las carpetas abren más rápido.",
@@ -475,7 +501,7 @@
     {
       "id": "serviciosretrasados",
       "nombre": "Retrasar servicios de programas al iniciar",
-      "descripcion": "3 servicios de programas (actualizadores y ayudantes) parten unos 2 minutos después de entrar, cuando el escritorio ya está listo: Acer Device Management Framework, ChatGPT, Claude.",
+      "descripcion": "10 servicios de programas (actualizadores y ayudantes) parten unos 2 minutos después de entrar, cuando el escritorio ya está listo: Acer Device Management Framework, ChatGPT, Claude, Gaming Services….",
       "nota": "Nunca toca servicios de Windows, antivirus, audio, Bluetooth, touchpad, VPN, acceso remoto ni temperatura.",
       "grupo": "optimizacion",
       "perfiles": [

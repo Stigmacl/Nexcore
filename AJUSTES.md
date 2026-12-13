@@ -1,10 +1,10 @@
-# Lista completa de ajustes de NexCore 0.6.90
+# Lista completa de ajustes de NexCore 0.6.91
 
 Todo lo que NexCore **puede** cambiar en Windows. Nada se aplica solo: tú eliges cada ajuste, NexCore guarda el valor anterior antes de tocar nada y todo se deshace desde **Optimización → Historial**.
 
 Esta lista se genera automáticamente desde el programa en cada versión (`NexCore.exe --exportar-ajustes`), así que siempre coincide con lo que hace el `.exe` publicado.
 
-**48 ajustes.** `HKCU` = solo tu usuario · `HKLM` = todo el equipo (pide administrador).
+**49 ajustes.** `HKCU` = solo tu usuario · `HKLM` = todo el equipo (pide administrador).
 
 ## Optimización
 
@@ -155,6 +155,14 @@ Windows abre tus programas de inicio apenas entras, sin la pausa de unos segundo
 |---|---|---|
 | `HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\Serialize` | `StartupDelayInMSec` | 0 |
 
+### No reabrir apps al prender  `reabrirapps`
+Windows deja de abrir solos los programas que quedaron abiertos al apagar. Lo que quitaste del inicio no vuelve.
+<br>_Recomendado en: Gamer, Oficina, Modo liviano, Teletrabajo, Stream, Edición_
+
+| Registro | Valor | Queda en |
+|---|---|---|
+| `HKCU\Software\Microsoft\Windows NT\CurrentVersion\Winlogon` | `RestartApps` | 0 |
+
 ### Sin registrar la fecha de último acceso  `ultimoacceso`
 Windows deja de escribir en el disco cada vez que abres un archivo o una carpeta. En discos mecánicos las carpetas abren más rápido.
 <br>_Requiere reiniciar · Algunos programas de respaldo usan esa fecha; la de modificación se sigue guardando._
@@ -172,7 +180,7 @@ Al apagar, Windows guarda su núcleo y arranca en menos tiempo. Con disco mecán
 | `HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Power` | `HiberbootEnabled` | 1 |
 
 ### Retrasar servicios de programas al iniciar  `serviciosretrasados`
-3 servicios de programas (actualizadores y ayudantes) parten unos 2 minutos después de entrar, cuando el escritorio ya está listo: Acer Device Management Framework, ChatGPT, Claude.
+10 servicios de programas (actualizadores y ayudantes) parten unos 2 minutos después de entrar, cuando el escritorio ya está listo: Acer Device Management Framework, ChatGPT, Claude, Gaming Services….
 <br>_Recomendado en: Modo liviano, Oficina, Teletrabajo · Requiere reiniciar · Nunca toca servicios de Windows, antivirus, audio, Bluetooth, touchpad, VPN, acceso remoto ni temperatura._
 
 Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
