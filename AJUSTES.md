@@ -1,10 +1,10 @@
-# Lista completa de ajustes de NexCore 0.7.1
+# Lista completa de ajustes de NexCore 0.7.2
 
 Todo lo que NexCore **puede** cambiar en Windows. Nada se aplica solo: tú eliges cada ajuste, NexCore guarda el valor anterior antes de tocar nada y todo se deshace desde **Optimización → Historial**.
 
 Esta lista se genera automáticamente desde el programa en cada versión (`NexCore.exe --exportar-ajustes`), así que siempre coincide con lo que hace el `.exe` publicado.
 
-**49 ajustes.** `HKCU` = solo tu usuario · `HKLM` = todo el equipo (pide administrador).
+**61 ajustes.** `HKCU` = solo tu usuario · `HKLM` = todo el equipo (pide administrador).
 
 ## Optimización
 
@@ -180,7 +180,7 @@ Al apagar, Windows guarda su núcleo y arranca en menos tiempo. Con disco mecán
 | `HKLM\SYSTEM\CurrentControlSet\Control\Session Manager\Power` | `HiberbootEnabled` | 1 |
 
 ### Retrasar servicios de programas al iniciar  `serviciosretrasados`
-10 servicios de programas (actualizadores y ayudantes) parten unos 2 minutos después de entrar, cuando el escritorio ya está listo: Acer Device Management Framework, ChatGPT, Claude, Gaming Services….
+Los servicios de programas ya arrancan con retraso.
 <br>_Recomendado en: Modo liviano, Oficina, Teletrabajo · Requiere reiniciar · Nunca toca servicios de Windows, antivirus, audio, Bluetooth, touchpad, VPN, acceso remoto ni temperatura._
 
 Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
@@ -270,6 +270,77 @@ Acción propia (no es solo un valor del registro): se describe arriba y también
 ### Sin ahorro de energía en PCI Express (enchufado)  `pcieahorro`
 La tarjeta de video y la WiFi no entran en ahorro entre cuadros: menos tirones y micro cortes.
 <br>_Recomendado en: Gamer_
+
+Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
+
+### Juegos con frecuencia variable (FreeSync / G-Sync)  `vrr`
+Los juegos que no la soportan por su cuenta también aprovechan la frecuencia variable del monitor: menos tirones.
+<br>_Recomendado en: Gamer, Stream_
+
+Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
+
+### HDR automático en juegos  `autohdr`
+Los juegos DirectX 11 y 12 sin HDR propio se ven con HDR.
+<br>_Recomendado en: Gamer_
+
+Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
+
+### Tareas programadas de telemetría  `tareastelemetria`
+Apaga las tareas que juntan datos de uso en segundo plano (evaluador de compatibilidad, CEIP, diagnóstico de disco). Menos disco y procesador.
+<br>_Recomendado en: Gamer, Oficina, Modo liviano_
+
+Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
+
+### Telemetría de fabricantes en manual  `telemetriafabricantes`
+Los servicios de reporte de uso de Intel y NVIDIA dejan de arrancar con Windows. Si un programa los necesita, Windows los abre.
+<br>_Recomendado en: Gamer, Oficina, Modo liviano_
+
+| Registro | Valor | Queda en |
+|---|---|---|
+| `HKLM\SYSTEM\CurrentControlSet\Services\dptftcs` | `Start` | 3 |
+
+Servicios que se detienen y pasan a manual: `dptftcs`
+
+### TRIM activado en el SSD  `trim`
+Windows le avisa al SSD qué espacio quedó libre: mantiene su velocidad de escritura con el tiempo.
+<br>_Recomendado en: Gamer, Stream, Teletrabajo, Edición, Oficina, Modo liviano_
+
+Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
+
+### Memoria virtual activada  `paginacion`
+Windows administra el archivo de paginación: evita que los juegos se cierren solos por falta de memoria.
+<br>_Recomendado en: Gamer, Stream, Teletrabajo, Edición, Oficina, Modo liviano · Requiere reiniciar · Hay «trucos» que la apagan para ganar rendimiento: no sirve y provoca cierres._
+
+Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
+
+### Procesador fresco en reposo (enchufado)  `cpuminimo`
+El procesador baja su velocidad cuando no haces nada: el notebook se calienta menos y le queda más turbo para jugar.
+<br>_Recomendado en: Gamer, Oficina, Teletrabajo, Modo liviano_
+
+Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
+
+### Tarjeta de red sin ahorro de energía  `redsinahorro`
+Apaga «Ethernet eficiente» y el ahorro verde de la tarjeta de red: menos micro cortes y ping más estable con cable.
+<br>_Recomendado en: Gamer, Stream, Teletrabajo · Requiere reiniciar · Se aplica al reiniciar o al desconectar y volver a conectar la red._
+
+Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
+
+### WiFi en la banda de 5 GHz  `wifibanda`
+La tarjeta WiFi prefiere la banda de 5 GHz: más rápida y con menos interferencia que la de 2,4 GHz.
+<br>_Recomendado en: Gamer, Stream, Teletrabajo · Requiere reiniciar · Se aplica al reiniciar o al desconectar y volver a conectar la red._
+
+Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
+
+### Antivirus de Windows liviano al escanear  `defenderbajo`
+El análisis programado de Microsoft Defender usa como máximo el 30 % del procesador y con prioridad baja. La protección en tiempo real no cambia.
+
+| Registro | Valor | Queda en |
+|---|---|---|
+| `HKLM\SOFTWARE\Policies\Microsoft\Windows Defender\Scan` | `AvgCPULoadFactor` | 30 |
+| `HKLM\SOFTWARE\Policies\Microsoft\Windows Defender\Scan` | `LowCpuPriority` | 1 |
+
+### Comprimir Windows (disco casi lleno)  `compactarwindows`
+Comprime los archivos de Windows y libera entre 2 y 4 GB sin borrar nada. Tarda varios minutos.
 
 Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
 
@@ -387,3 +458,10 @@ Apaga «Click to Do», que analiza lo que hay en tu pantalla en los equipos Copi
 PowerShell 7 deja de enviar datos de uso a Microsoft.
 
 Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
+
+### Avisos de OneDrive y Microsoft 365 en el Explorador  `anunciosexplorador`
+El Explorador de archivos deja de mostrar avisos para que pruebes OneDrive o Microsoft 365.
+
+| Registro | Valor | Queda en |
+|---|---|---|
+| `HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced` | `ShowSyncProviderNotifications` | 0 |

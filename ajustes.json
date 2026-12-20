@@ -1,5 +1,5 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "ajustes": [
     {
       "id": "energia",
@@ -15,7 +15,8 @@
       "reinicio": null,
       "registro": [],
       "servicios": [],
-      "accionPropia": true
+      "accionPropia": true,
+      "soloPlus": false
     },
     {
       "id": "gamedvr",
@@ -45,7 +46,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "redahorro",
@@ -68,7 +70,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "modojuego",
@@ -96,7 +99,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "hags",
@@ -119,7 +123,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "ventana",
@@ -134,7 +139,8 @@
       "reinicio": null,
       "registro": [],
       "servicios": [],
-      "accionPropia": true
+      "accionPropia": true,
+      "soloPlus": false
     },
     {
       "id": "prioridadjuegos",
@@ -161,7 +167,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "p2p",
@@ -187,7 +194,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "sugerencias",
@@ -237,7 +245,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "segundoplano",
@@ -258,7 +267,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "efectos",
@@ -285,7 +295,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "telemetria",
@@ -315,7 +326,8 @@
       "servicios": [
         "DiagTrack"
       ],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "sysmain",
@@ -338,7 +350,8 @@
       "servicios": [
         "SysMain"
       ],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "indexado",
@@ -361,7 +374,8 @@
       "servicios": [
         "WSearch"
       ],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "ducking",
@@ -384,7 +398,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "busquedaweb",
@@ -407,7 +422,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "inicioapps",
@@ -429,7 +445,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "reabrirapps",
@@ -455,7 +472,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "ultimoacceso",
@@ -474,7 +492,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "iniciorapido",
@@ -496,12 +515,13 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "serviciosretrasados",
       "nombre": "Retrasar servicios de programas al iniciar",
-      "descripcion": "10 servicios de programas (actualizadores y ayudantes) parten unos 2 minutos después de entrar, cuando el escritorio ya está listo: Acer Device Management Framework, ChatGPT, Claude, Gaming Services….",
+      "descripcion": "Los servicios de programas ya arrancan con retraso.",
       "nota": "Nunca toca servicios de Windows, antivirus, audio, Bluetooth, touchpad, VPN, acceso remoto ni temperatura.",
       "grupo": "optimizacion",
       "perfiles": [
@@ -512,7 +532,8 @@
       "reinicio": "reiniciar",
       "registro": [],
       "servicios": [],
-      "accionPropia": true
+      "accionPropia": true,
+      "soloPlus": false
     },
     {
       "id": "dnsrapido",
@@ -531,7 +552,8 @@
       "reinicio": null,
       "registro": [],
       "servicios": [],
-      "accionPropia": true
+      "accionPropia": true,
+      "soloPlus": false
     },
     {
       "id": "mouse",
@@ -546,7 +568,8 @@
       "reinicio": null,
       "registro": [],
       "servicios": [],
-      "accionPropia": true
+      "accionPropia": true,
+      "soloPlus": false
     },
     {
       "id": "usb",
@@ -562,7 +585,8 @@
       "reinicio": null,
       "registro": [],
       "servicios": [],
-      "accionPropia": true
+      "accionPropia": true,
+      "soloPlus": false
     },
     {
       "id": "wifiahorro",
@@ -578,7 +602,8 @@
       "reinicio": null,
       "registro": [],
       "servicios": [],
-      "accionPropia": true
+      "accionPropia": true,
+      "soloPlus": false
     },
     {
       "id": "widgets",
@@ -597,7 +622,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "copilot",
@@ -616,7 +642,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "recall",
@@ -635,7 +662,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "publicidad",
@@ -654,7 +682,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "inicio-recomendaciones",
@@ -673,7 +702,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "consejos",
@@ -716,7 +746,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "bloqueo-anuncios",
@@ -741,7 +772,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "edge-fondo",
@@ -766,7 +798,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "edge-reposo",
@@ -791,7 +824,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "chrome-memoria",
@@ -810,7 +844,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "chrome-fondo",
@@ -829,7 +864,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "actividad",
@@ -854,7 +890,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "finalizartarea",
@@ -877,7 +914,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "teclasespeciales",
@@ -892,7 +930,8 @@
       "reinicio": "cerrar sesión",
       "registro": [],
       "servicios": [],
-      "accionPropia": true
+      "accionPropia": true,
+      "soloPlus": false
     },
     {
       "id": "extensiones",
@@ -915,7 +954,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "noreiniciowu",
@@ -941,7 +981,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "pantallazodetalle",
@@ -963,7 +1004,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "driversvideowu",
@@ -982,7 +1024,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "appsfabricante",
@@ -1001,7 +1044,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "clicktodo",
@@ -1020,7 +1064,8 @@
         }
       ],
       "servicios": [],
-      "accionPropia": false
+      "accionPropia": false,
+      "soloPlus": false
     },
     {
       "id": "telemetriapowershell",
@@ -1032,7 +1077,8 @@
       "reinicio": null,
       "registro": [],
       "servicios": [],
-      "accionPropia": true
+      "accionPropia": true,
+      "soloPlus": false
     },
     {
       "id": "wifimaximo",
@@ -1048,7 +1094,8 @@
       "reinicio": null,
       "registro": [],
       "servicios": [],
-      "accionPropia": true
+      "accionPropia": true,
+      "soloPlus": false
     },
     {
       "id": "usbsuspension",
@@ -1063,7 +1110,8 @@
       "reinicio": null,
       "registro": [],
       "servicios": [],
-      "accionPropia": true
+      "accionPropia": true,
+      "soloPlus": false
     },
     {
       "id": "pcieahorro",
@@ -1077,7 +1125,233 @@
       "reinicio": null,
       "registro": [],
       "servicios": [],
-      "accionPropia": true
+      "accionPropia": true,
+      "soloPlus": false
+    },
+    {
+      "id": "vrr",
+      "nombre": "Juegos con frecuencia variable (FreeSync / G-Sync)",
+      "descripcion": "Los juegos que no la soportan por su cuenta también aprovechan la frecuencia variable del monitor: menos tirones.",
+      "nota": null,
+      "grupo": "optimizacion",
+      "perfiles": [
+        "gamer",
+        "stream"
+      ],
+      "reinicio": null,
+      "registro": [],
+      "servicios": [],
+      "accionPropia": true,
+      "soloPlus": false
+    },
+    {
+      "id": "autohdr",
+      "nombre": "HDR automático en juegos",
+      "descripcion": "Los juegos DirectX 11 y 12 sin HDR propio se ven con HDR.",
+      "nota": null,
+      "grupo": "optimizacion",
+      "perfiles": [
+        "gamer"
+      ],
+      "reinicio": null,
+      "registro": [],
+      "servicios": [],
+      "accionPropia": true,
+      "soloPlus": false
+    },
+    {
+      "id": "tareastelemetria",
+      "nombre": "Tareas programadas de telemetría",
+      "descripcion": "Apaga las tareas que juntan datos de uso en segundo plano (evaluador de compatibilidad, CEIP, diagnóstico de disco). Menos disco y procesador.",
+      "nota": null,
+      "grupo": "optimizacion",
+      "perfiles": [
+        "gamer",
+        "oficina",
+        "basico"
+      ],
+      "reinicio": null,
+      "registro": [],
+      "servicios": [],
+      "accionPropia": true,
+      "soloPlus": false
+    },
+    {
+      "id": "telemetriafabricantes",
+      "nombre": "Telemetría de fabricantes en manual",
+      "descripcion": "Los servicios de reporte de uso de Intel y NVIDIA dejan de arrancar con Windows. Si un programa los necesita, Windows los abre.",
+      "nota": null,
+      "grupo": "optimizacion",
+      "perfiles": [
+        "gamer",
+        "oficina",
+        "basico"
+      ],
+      "reinicio": null,
+      "registro": [
+        {
+          "colmena": "HKLM",
+          "ruta": "SYSTEM\\CurrentControlSet\\Services\\dptftcs",
+          "nombre": "Start",
+          "valor": 3
+        }
+      ],
+      "servicios": [
+        "dptftcs"
+      ],
+      "accionPropia": false,
+      "soloPlus": false
+    },
+    {
+      "id": "anunciosexplorador",
+      "nombre": "Avisos de OneDrive y Microsoft 365 en el Explorador",
+      "descripcion": "El Explorador de archivos deja de mostrar avisos para que pruebes OneDrive o Microsoft 365.",
+      "nota": null,
+      "grupo": "debloat",
+      "perfiles": [],
+      "reinicio": null,
+      "registro": [
+        {
+          "colmena": "HKCU",
+          "ruta": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\Advanced",
+          "nombre": "ShowSyncProviderNotifications",
+          "valor": 0
+        }
+      ],
+      "servicios": [],
+      "accionPropia": false,
+      "soloPlus": false
+    },
+    {
+      "id": "trim",
+      "nombre": "TRIM activado en el SSD",
+      "descripcion": "Windows le avisa al SSD qué espacio quedó libre: mantiene su velocidad de escritura con el tiempo.",
+      "nota": null,
+      "grupo": "optimizacion",
+      "perfiles": [
+        "gamer",
+        "stream",
+        "teletrabajo",
+        "creador",
+        "oficina",
+        "basico"
+      ],
+      "reinicio": null,
+      "registro": [],
+      "servicios": [],
+      "accionPropia": true,
+      "soloPlus": false
+    },
+    {
+      "id": "paginacion",
+      "nombre": "Memoria virtual activada",
+      "descripcion": "Windows administra el archivo de paginación: evita que los juegos se cierren solos por falta de memoria.",
+      "nota": "Hay «trucos» que la apagan para ganar rendimiento: no sirve y provoca cierres.",
+      "grupo": "optimizacion",
+      "perfiles": [
+        "gamer",
+        "stream",
+        "teletrabajo",
+        "creador",
+        "oficina",
+        "basico"
+      ],
+      "reinicio": "reiniciar",
+      "registro": [],
+      "servicios": [],
+      "accionPropia": true,
+      "soloPlus": false
+    },
+    {
+      "id": "cpuminimo",
+      "nombre": "Procesador fresco en reposo (enchufado)",
+      "descripcion": "El procesador baja su velocidad cuando no haces nada: el notebook se calienta menos y le queda más turbo para jugar.",
+      "nota": null,
+      "grupo": "optimizacion",
+      "perfiles": [
+        "gamer",
+        "oficina",
+        "teletrabajo",
+        "basico"
+      ],
+      "reinicio": null,
+      "registro": [],
+      "servicios": [],
+      "accionPropia": true,
+      "soloPlus": false
+    },
+    {
+      "id": "redsinahorro",
+      "nombre": "Tarjeta de red sin ahorro de energía",
+      "descripcion": "Apaga «Ethernet eficiente» y el ahorro verde de la tarjeta de red: menos micro cortes y ping más estable con cable.",
+      "nota": "Se aplica al reiniciar o al desconectar y volver a conectar la red.",
+      "grupo": "optimizacion",
+      "perfiles": [
+        "gamer",
+        "stream",
+        "teletrabajo"
+      ],
+      "reinicio": "reiniciar",
+      "registro": [],
+      "servicios": [],
+      "accionPropia": true,
+      "soloPlus": false
+    },
+    {
+      "id": "wifibanda",
+      "nombre": "WiFi en la banda de 5 GHz",
+      "descripcion": "La tarjeta WiFi prefiere la banda de 5 GHz: más rápida y con menos interferencia que la de 2,4 GHz.",
+      "nota": "Se aplica al reiniciar o al desconectar y volver a conectar la red.",
+      "grupo": "optimizacion",
+      "perfiles": [
+        "gamer",
+        "stream",
+        "teletrabajo"
+      ],
+      "reinicio": "reiniciar",
+      "registro": [],
+      "servicios": [],
+      "accionPropia": true,
+      "soloPlus": false
+    },
+    {
+      "id": "defenderbajo",
+      "nombre": "Antivirus de Windows liviano al escanear",
+      "descripcion": "El análisis programado de Microsoft Defender usa como máximo el 30 % del procesador y con prioridad baja. La protección en tiempo real no cambia.",
+      "nota": null,
+      "grupo": "optimizacion",
+      "perfiles": [],
+      "reinicio": null,
+      "registro": [
+        {
+          "colmena": "HKLM",
+          "ruta": "SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Scan",
+          "nombre": "AvgCPULoadFactor",
+          "valor": 30
+        },
+        {
+          "colmena": "HKLM",
+          "ruta": "SOFTWARE\\Policies\\Microsoft\\Windows Defender\\Scan",
+          "nombre": "LowCpuPriority",
+          "valor": 1
+        }
+      ],
+      "servicios": [],
+      "accionPropia": false,
+      "soloPlus": true
+    },
+    {
+      "id": "compactarwindows",
+      "nombre": "Comprimir Windows (disco casi lleno)",
+      "descripcion": "Comprime los archivos de Windows y libera entre 2 y 4 GB sin borrar nada. Tarda varios minutos.",
+      "nota": null,
+      "grupo": "optimizacion",
+      "perfiles": [],
+      "reinicio": null,
+      "registro": [],
+      "servicios": [],
+      "accionPropia": true,
+      "soloPlus": true
     }
   ]
 }
