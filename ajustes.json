@@ -1,5 +1,5 @@
 {
-  "version": "0.7.5",
+  "version": "0.7.6",
   "ajustes": [
     {
       "id": "energia",
@@ -558,7 +558,7 @@
     {
       "id": "mouse",
       "nombre": "Mouse sin aceleración",
-      "descripcion": "Apaga «Mejorar la precisión del puntero»: el cursor y la mira se mueven siempre lo mismo para el mismo gesto. Más puntería en juegos de disparos.",
+      "descripcion": "Apaga Mejorar la precisión del puntero: el cursor y la mira se mueven siempre lo mismo para el mismo gesto. Más puntería en juegos de disparos.",
       "nota": "Al principio el mouse puede sentirse más lento; ajusta la sensibilidad en el juego o en el software del mouse.",
       "grupo": "optimizacion",
       "perfiles": [
@@ -708,7 +708,7 @@
     {
       "id": "consejos",
       "nombre": "Sugerencias en Configuración y al iniciar",
-      "descripcion": "Sin contenido sugerido en Configuración ni la pantalla de «terminemos de configurar tu equipo».",
+      "descripcion": "Sin contenido sugerido en Configuración ni la pantalla para terminar de configurar tu equipo.",
       "nota": null,
       "grupo": "debloat",
       "perfiles": [],
@@ -895,8 +895,8 @@
     },
     {
       "id": "finalizartarea",
-      "nombre": "«Finalizar tarea» en la barra de tareas",
-      "descripcion": "Clic derecho en un programa de la barra → «Finalizar tarea». Cierra un juego colgado sin abrir el Administrador de tareas.",
+      "nombre": "Finalizar tarea en la barra de tareas",
+      "descripcion": "Clic derecho en un programa de la barra → Finalizar tarea. Cierra un juego colgado sin abrir el Administrador de tareas.",
       "nota": null,
       "grupo": "optimizacion",
       "perfiles": [
@@ -936,7 +936,7 @@
     {
       "id": "extensiones",
       "nombre": "Mostrar las extensiones de los archivos",
-      "descripcion": "Ves si un archivo es .exe aunque se llame «mod.pdf». Ayuda a no abrir programas disfrazados.",
+      "descripcion": "Ves si un archivo es .exe aunque se llame mod.pdf. Ayuda a no abrir programas disfrazados.",
       "nota": null,
       "grupo": "optimizacion",
       "perfiles": [
@@ -1011,7 +1011,7 @@
       "id": "driversvideowu",
       "nombre": "Windows Update no cambia tus drivers",
       "descripcion": "Windows deja de reemplazar el driver de video (u otros) que instalaste tú. Útil si un driver nuevo te dio problemas.",
-      "nota": "Los drivers quedan a tu cargo: NexCore te avisa en «Descargas» cuando hay versión nueva.",
+      "nota": "Los drivers quedan a tu cargo: NexCore te avisa en Descargas cuando hay versión nueva.",
       "grupo": "optimizacion",
       "perfiles": [],
       "reinicio": null,
@@ -1050,7 +1050,7 @@
     {
       "id": "clicktodo",
       "nombre": "Click to Do (IA de Windows)",
-      "descripcion": "Apaga «Click to Do», que analiza lo que hay en tu pantalla en los equipos Copilot+.",
+      "descripcion": "Apaga Click to Do, que analiza lo que hay en tu pantalla en los equipos Copilot+.",
       "nota": null,
       "grupo": "debloat",
       "perfiles": [],
@@ -1246,7 +1246,7 @@
       "id": "paginacion",
       "nombre": "Memoria virtual activada",
       "descripcion": "Windows administra el archivo de paginación: evita que los juegos se cierren solos por falta de memoria.",
-      "nota": "Hay «trucos» que la apagan para ganar rendimiento: no sirve y provoca cierres.",
+      "nota": "Hay trucos que la apagan para ganar rendimiento: no sirve y provoca cierres.",
       "grupo": "optimizacion",
       "perfiles": [
         "gamer",
@@ -1283,7 +1283,7 @@
     {
       "id": "redsinahorro",
       "nombre": "Tarjeta de red sin ahorro de energía",
-      "descripcion": "Apaga «Ethernet eficiente» y el ahorro verde de la tarjeta de red: menos micro cortes y ping más estable con cable.",
+      "descripcion": "Apaga Ethernet eficiente y el ahorro verde de la tarjeta de red: menos micro cortes y ping más estable con cable.",
       "nota": "Se aplica al reiniciar o al desconectar y volver a conectar la red.",
       "grupo": "optimizacion",
       "perfiles": [

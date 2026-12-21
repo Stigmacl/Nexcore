@@ -1,4 +1,4 @@
-# Lista completa de ajustes de NexCore 0.7.5
+# Lista completa de ajustes de NexCore 0.7.6
 
 Todo lo que NexCore **puede** cambiar en Windows. Nada se aplica solo: tú eliges cada ajuste, NexCore guarda el valor anterior antes de tocar nada y todo se deshace desde **Optimización → Historial**.
 
@@ -192,7 +192,7 @@ Mide Cloudflare, Google, Quad9 y OpenDNS contra el DNS de tu proveedor y deja el
 Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
 
 ### Mouse sin aceleración  `mouse`
-Apaga «Mejorar la precisión del puntero»: el cursor y la mira se mueven siempre lo mismo para el mismo gesto. Más puntería en juegos de disparos.
+Apaga Mejorar la precisión del puntero: el cursor y la mira se mueven siempre lo mismo para el mismo gesto. Más puntería en juegos de disparos.
 <br>_Recomendado en: Gamer, Stream · Al principio el mouse puede sentirse más lento; ajusta la sensibilidad en el juego o en el software del mouse._
 
 Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
@@ -209,8 +209,8 @@ El adaptador inalámbrico trabaja a máximo rendimiento: menos saltos de ping y 
 
 Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
 
-### «Finalizar tarea» en la barra de tareas  `finalizartarea`
-Clic derecho en un programa de la barra → «Finalizar tarea». Cierra un juego colgado sin abrir el Administrador de tareas.
+### Finalizar tarea en la barra de tareas  `finalizartarea`
+Clic derecho en un programa de la barra → Finalizar tarea. Cierra un juego colgado sin abrir el Administrador de tareas.
 <br>_Recomendado en: Gamer, Stream, Edición_
 
 | Registro | Valor | Queda en |
@@ -224,7 +224,7 @@ Apretar Shift cinco veces en un juego ya no saca al escritorio con el aviso de T
 Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
 
 ### Mostrar las extensiones de los archivos  `extensiones`
-Ves si un archivo es .exe aunque se llame «mod.pdf». Ayuda a no abrir programas disfrazados.
+Ves si un archivo es .exe aunque se llame mod.pdf. Ayuda a no abrir programas disfrazados.
 <br>_Recomendado en: Oficina, Teletrabajo, Gamer_
 
 | Registro | Valor | Queda en |
@@ -249,7 +249,7 @@ Si Windows se cae, el pantallazo azul muestra el código y el archivo culpable. 
 
 ### Windows Update no cambia tus drivers  `driversvideowu`
 Windows deja de reemplazar el driver de video (u otros) que instalaste tú. Útil si un driver nuevo te dio problemas.
-<br>_Los drivers quedan a tu cargo: NexCore te avisa en «Descargas» cuando hay versión nueva._
+<br>_Los drivers quedan a tu cargo: NexCore te avisa en Descargas cuando hay versión nueva._
 
 | Registro | Valor | Queda en |
 |---|---|---|
@@ -309,7 +309,7 @@ Acción propia (no es solo un valor del registro): se describe arriba y también
 
 ### Memoria virtual activada  `paginacion`
 Windows administra el archivo de paginación: evita que los juegos se cierren solos por falta de memoria.
-<br>_Recomendado en: Gamer, Stream, Teletrabajo, Edición, Oficina, Modo liviano · Requiere reiniciar · Hay «trucos» que la apagan para ganar rendimiento: no sirve y provoca cierres._
+<br>_Recomendado en: Gamer, Stream, Teletrabajo, Edición, Oficina, Modo liviano · Requiere reiniciar · Hay trucos que la apagan para ganar rendimiento: no sirve y provoca cierres._
 
 Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
 
@@ -320,7 +320,7 @@ El procesador baja su velocidad cuando no haces nada: el notebook se calienta me
 Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
 
 ### Tarjeta de red sin ahorro de energía  `redsinahorro`
-Apaga «Ethernet eficiente» y el ahorro verde de la tarjeta de red: menos micro cortes y ping más estable con cable.
+Apaga Ethernet eficiente y el ahorro verde de la tarjeta de red: menos micro cortes y ping más estable con cable.
 <br>_Recomendado en: Gamer, Stream, Teletrabajo · Requiere reiniciar · Se aplica al reiniciar o al desconectar y volver a conectar la red._
 
 Acción propia (no es solo un valor del registro): se describe arriba y también guarda el estado anterior para deshacer.
@@ -384,7 +384,7 @@ El menú Inicio deja de promocionar apps de la Tienda.
 | `HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced` | `Start_IrisRecommendations` | 0 |
 
 ### Sugerencias en Configuración y al iniciar  `consejos`
-Sin contenido sugerido en Configuración ni la pantalla de «terminemos de configurar tu equipo».
+Sin contenido sugerido en Configuración ni la pantalla para terminar de configurar tu equipo.
 
 | Registro | Valor | Queda en |
 |---|---|---|
@@ -448,7 +448,7 @@ Al conectar un mouse, teclado o audífono, Windows ya no descarga por su cuenta 
 | `HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Device Metadata` | `PreventDeviceMetadataFromNetwork` | 1 |
 
 ### Click to Do (IA de Windows)  `clicktodo`
-Apaga «Click to Do», que analiza lo que hay en tu pantalla en los equipos Copilot+.
+Apaga Click to Do, que analiza lo que hay en tu pantalla en los equipos Copilot+.
 
 | Registro | Valor | Queda en |
 |---|---|---|

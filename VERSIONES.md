@@ -6,6 +6,7 @@ Descarga oficial: https://nexcore.tacticalopschile.cl
 
 | Versión | SHA-256 | VirusTotal |
 |---|---|---|
+| 0.7.6 | `1d0c1e993adaf1b9f29fd85aadad133d08a3b171bc0b8670344c5e251ce5883d` | [análisis](https://www.virustotal.com/gui/file/1d0c1e993adaf1b9f29fd85aadad133d08a3b171bc0b8670344c5e251ce5883d) |
 | 0.7.5 | `69a6406722a8b3ea807a3f9f169297c85e72809858bcd7a5cef532150f980a21` | [análisis](https://www.virustotal.com/gui/file/69a6406722a8b3ea807a3f9f169297c85e72809858bcd7a5cef532150f980a21) |
 | 0.7.4 | `4b55a7336101ac98867f015cd2f28f2134ac2bc92fd0a8ad59257a31a16da158` | [análisis](https://www.virustotal.com/gui/file/4b55a7336101ac98867f015cd2f28f2134ac2bc92fd0a8ad59257a31a16da158) |
 | 0.7.3 | `3bafbc0a962d37a4c21d1f56b5c65322ea00f47b5e662191996176d0ad07b238` | [análisis](https://www.virustotal.com/gui/file/3bafbc0a962d37a4c21d1f56b5c65322ea00f47b5e662191996176d0ad07b238) |
